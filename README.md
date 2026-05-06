@@ -55,12 +55,12 @@ The project focuses on digital communication concepts, signal processing, and pr
 ---
 
 ## Project Structure
-Digital-Communication-System/
-─ ModulationTaskThree.grc
-─ DemodulationTaskThree.grc
-─ 1220686_1221960_1222177CommProj.pdf
-─ Comm+Project+sec3.pdf
-─ README.md
+* Digital-Communication-System/
+- ModulationTaskThree.grc
+- DemodulationTaskThree.grc
+- 1220686_1221960_1222177CommProj.pdf
+- Comm+Project+sec3.pdf
+- README.md
 
 ---
 
